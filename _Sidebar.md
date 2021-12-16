@@ -5,6 +5,6 @@
   - [Wireframe](https://github.com/loocia1910/senior-class/wiki/Wireframe#wireframe)
   - [DB Schema](https://github.com/loocia1910/senior-class/wiki/DB-Schema#db-schema)
   - [API Documents](https://github.com/loocia1910/senior-class/wiki/API-Documents#api-documents)
-  - [Used Stack](https://github.com/loocia1910/senior-class/wiki/Architecture-Diagram#architecture-diagram)
+  - [Tech Stack](https://github.com/loocia1910/senior-class/wiki/Architecture-Diagram#architecture-diagram)
   - [Flow Chart](https://github.com/loocia1910/senior-class/wiki/Flow-Chart#flow-chart)
   - [Final App View](https://github.com/loocia1910/senior-class/wiki/Final-App-Screen#app-view)

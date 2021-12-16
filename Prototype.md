@@ -1,2 +1,2 @@
 # Prototype
-<a href="https://www.figma.com/file/zzGv9rII9SjStkWDgMhsUu/%EC%8B%9C%EB%8B%88%EC%96%B4%ED%81%B4%EB%9E%98%EC%8A%A4?node-id=0%3A1">프로토타입</a>
+<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FzzGv9rII9SjStkWDgMhsUu%2F%25EC%258B%259C%25EB%258B%2588%25EC%2596%25B4%25ED%2581%25B4%25EB%259E%2598%25EC%258A%25A4%3Fnode-id%3D0%253A1" allowfullscreen></iframe>

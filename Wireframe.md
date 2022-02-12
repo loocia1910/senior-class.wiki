@@ -19,10 +19,6 @@
    <img src='https://user-images.githubusercontent.com/81205088/153697725-2af6b301-3c4f-4cc7-8877-c045e586373d.png' alt='강사지원'/>
    <br><br>  
 
-   ###  ✒ 랜딩페이지  
-   <img src='' alt='랜딩페이지'/>
-   <br><br>  
-
    ### ✒ 클래스 리스트
    <img src='https://user-images.githubusercontent.com/81205088/153697726-2a0aa21c-e6a8-46d8-b212-f310609b8f54.png' alt='클래스 리스트'/>
    <br><br>  

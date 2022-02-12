@@ -3,7 +3,7 @@
 
 
 
-   ** 랜딩페이지**   
+   ** 랜딩페이지 **   
    <img src='https://user-images.githubusercontent.com/81205088/153697717-d9945e11-a500-4415-88d3-1e0ce482489a.png' alt='랜딩페이지'/>
    <br><br>
    ** 회원가입 **   

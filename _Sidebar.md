@@ -9,4 +9,4 @@
 <br>
   📝 &nbsp; <strong> [API Documents](https://github.com/loocia1910/senior-class/wiki/API-Documents#api-documents)</strong>   <br>
 <br>
-  🖼 &nbsp; <strong> [Final App View](https://github.com/loocia1910/senior-class/wiki/Final-App-Screen#app-view)</strong>   <br>
+  🖼 &nbsp; <strong> [Final App View](https://github.com/loocia1910/senior-class/wiki/Final-App-View)</strong>   <br>

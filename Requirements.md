@@ -5,6 +5,8 @@
 - [X] 비밀번호 형식 검사
 - [X] 비밀번호 해쉬화(bcrypt)
 - [X] jwt 토큰
+   - [X] accessToken - headers로 보내기
+   - [X] refreshToken - cookie로 보내기
 - [X] 회원가입 ok페이지로 네비게이트
    <br><br>  
 

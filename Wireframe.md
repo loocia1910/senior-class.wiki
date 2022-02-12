@@ -6,6 +6,7 @@
    ### 랜딩페이지   
    <img src='https://user-images.githubusercontent.com/81205088/153697717-d9945e11-a500-4415-88d3-1e0ce482489a.png' alt='랜딩페이지'/>
    <br><br>  
+
    ### 회원가입   
    <img src='https://user-images.githubusercontent.com/81205088/153697719-464ba2c3-4e85-452d-a05d-17b25f432f58.png' alt='회원가입'/>
    <br><br>  

@@ -5,13 +5,13 @@
 
    ### 랜딩페이지   
    <img src='https://user-images.githubusercontent.com/81205088/153697717-d9945e11-a500-4415-88d3-1e0ce482489a.png' alt='랜딩페이지'/>
-   <br><br>
+   <br><br>  
    ### 회원가입   
    <img src='https://user-images.githubusercontent.com/81205088/153697719-464ba2c3-4e85-452d-a05d-17b25f432f58.png' alt='회원가입'/>
-   <br><br>
+   <br><br>  
    ### 로그인 
    <img src='https://user-images.githubusercontent.com/81205088/153697722-d4a47087-9aa9-48d7-8fa4-12968e9739e3.png' alt='로그인'/>
-   <br><br>
+   <br><br>  
    ### 강사지원
    <img src='https://user-images.githubusercontent.com/81205088/153697725-2af6b301-3c4f-4cc7-8877-c045e586373d.png' alt='강사지원'/>
    <br><br>
